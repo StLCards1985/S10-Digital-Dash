@@ -1,7 +1,8 @@
 <p align="center">
-  <a href="https://www.simhubdash.com/">
-    <img src="https://www.simhubdash.com/wp-content/uploads/2017/09/gamehub-icon-small-text-1.png" alt="SimHub" width="540">
-  </a>
+  <img src="assets/flaming_gsr_transparent.png" alt="Gibson Sim Racing" width="540">
+</p>
+<p align="center">
+  <a href="https://www.simhubdash.com/">Compatible with SimHub</a>
 </p>
 
 # 1989 Chevrolet S10 Digital Dash
@@ -44,6 +45,7 @@ and the [supplied video](https://www.youtube.com/watch?v=4qigntyJW_Y) for the ou
 - [fonts/](./fonts/): font information in [README.TXT](./fonts/README.TXT).
   Unlike the Z06 dashboard, this dash needs no standalone font files.
 - [dashboard/](./dashboard/): importable version 1.0 package.
+- [assets/](./assets/): Gibson Sim Racing logo used in this README.
 - [src/](./src/): artwork renderer, package builder and preview generator.
 - [tests/](./tests/): dashboard regression and optional native connector checks.
 - [docs/](./docs/): version 1.0 features and reconstructed revision history.
@@ -311,8 +313,7 @@ For rendering, `render_artwork.py` reads Arial from `C:\Windows\Fonts` and Euras
 
 This project's original files are provided under the [MIT License](./LICENSE).
 SimHub, Assetto Corsa, Chevrolet and their respective marks belong to their owners.
-The logo is hosted by SimHub, identifies the supported platform, and is not
-covered by this project's MIT license. The separately obtained
-UDP connector and fonts are subject to their own terms; they are not included
-as standalone files. Reference photos and the original prompt stay local and
-are excluded by `.gitignore`.
+The Gibson Sim Racing logo is used with permission and is not covered by the
+project's MIT license. The separately obtained UDP connector and fonts are
+subject to their own terms; they are not included as standalone files.
+Reference photos and the original prompt stay local and are excluded by `.gitignore`.

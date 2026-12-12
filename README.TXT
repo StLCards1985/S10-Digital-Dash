@@ -52,6 +52,7 @@ FOLDER LAYOUT
   fonts\          Font information in fonts\README.TXT. Unlike the Z06
                   dashboard, this dash needs no standalone font files.
   dashboard\      Importable SimHub dashboard.
+  assets\         Gibson Sim Racing logo used in README.md.
   src\            Artwork renderer, package builder and preview generator.
   tests\          Dashboard and optional native connector tests.
   docs\           Version 1.0 features and reconstructed changelog.
