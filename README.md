@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.simhubdash.com/">
-    <img src="https://www.simhubdash.com/wp-content/uploads/2017/09/gamehub-icon-small-text-1.png" alt="SimHub" width="280">
+    <img src="https://www.simhubdash.com/wp-content/uploads/2017/09/gamehub-icon-small-text-1.png" alt="SimHub" width="540">
   </a>
 </p>
 
