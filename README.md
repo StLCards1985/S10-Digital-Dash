@@ -5,7 +5,7 @@
   <a href="https://www.simhubdash.com/">Compatible with SimHub</a>
 </p>
 
-# 1989 Chevrolet S10 Digital Dash
+<h1 align="center">1989 Chevrolet S10 Digital Dash</h1>
 
 **Version 1.0** · A photo-calibrated SimHub dashboard for Assetto Corsa, featuring
 the 1989 S10's VFD-style instruments, live telemetry, sequential indicators and
