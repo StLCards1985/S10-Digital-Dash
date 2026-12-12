@@ -1,0 +1,80 @@
+1989 Chevrolet S10 for SimHub - Changelog
+=========================================
+
+Current dashboard version: 1.0
+
+The earlier builds were not formally numbered. The v0.x labels below are
+retrospective milestones assigned to the documented work in chronological
+order; they are not claims that separate numbered releases were shipped.
+
+Version 1.0 - Completed dashboard
+--------------------------------
+- Designated the completed dashboard as version 1.0 in the documentation
+  and the SimHub package description, without changing its SimHub title.
+- Added the features/functionality guide and this changelog.
+- Removed the obsolete S10Odometer companion's project DLL, source and
+  dedicated build/test scripts. Existing installed files and saved mileage
+  were not deleted; the supplied UDP connector remains in use.
+
+Version 0.8 - Connector mileage and documentation
+-------------------------------------------------
+- Replaced the separate companion's mileage source with CSP total distance
+  received through the existing UDP connector's LegacyDataExtension.
+- Changed the odometer to seven whole-mile digits, a decimal and tenths;
+  added unavailable-data handling and retained miles regardless of speed units.
+- Documented connector setup, precision and stale-data limitations, old
+  mileage migration caveats, and the need for live persistence checks.
+
+Version 0.7 - Sequential indicators
+-----------------------------------
+- Redrew the left and right indicators as shorter, taller nested arrows,
+  using the third reference photo and supplied video.
+- Added small-to-medium-to-large-to-off sequencing, synchronized hazards,
+  reset behavior and day/night animated previews.
+- Preserved the surrounding dashboard artwork and layout.
+
+Version 0.6 - Organized deliverables
+-----------------------------------
+- Moved dashboard previews into preview\ and added fonts\README.TXT.
+- Kept runtime lettering and digits embedded as sprites; no fonts required
+  for using the dashboard.
+
+Version 0.5 - Extended Controls and vehicle-status page
+--------------------------------------------------------
+- Used the supplied UDP connector and CSP fields for indicators and vehicle
+  controls, preserving fallbacks where available.
+- Added a third page for ABS, traction control, headlights and wipers in the
+  lap-timer area while keeping the tire/brake readings.
+- Changed the name shown in SimHub to "1989 Chevrolet S10", preserving the
+  dashboard ID and external package filename.
+
+Version 0.4 - Center layout and per-car mileage
+-----------------------------------------------
+- Scaled and arranged the instruments to restore the odometer under the
+  speedometer and the gear indicator at bottom center, maximizing the canvas.
+- Removed the TRIP label and initially added a separate companion to track
+  six whole-mile digits per car/mod. This approach was superseded by v0.8
+  and its companion project files were removed in v1.0.
+
+Version 0.3 - Black backgrounds and night mode
+----------------------------------------------
+- Replaced tinted panels with black and adapted the layout to 1280x720 for
+  the 1920x720 GRID Porsche display.
+- Added day/night artwork and mapped global or dash-local palette controls,
+  together with native and physical-display previews.
+
+Version 0.2 - Photo-calibrated dashboard
+-----------------------------------------
+- Replaced early approximations with photo-calibrated VFD artwork, correcting
+  the tachometer, coolant, fuel and other display shapes and removing trim.
+- Built an importable sprite-based SimHub dashboard with instrument and
+  race-data screens, telemetry bindings and previews.
+- Added Markdown and plain-text instructions; retained an uppercase
+  README.TXT filename with normal mixed-case contents.
+
+Version 0.1 - Initial prototypes
+--------------------------------
+- Started the S10 dashboard from the original user prompt and supplied
+  reference photographs, with initial dashboard, preview and font guidance.
+- Early artwork was identified as insufficiently faithful, prompting the
+  photo-calibrated revision in v0.2.

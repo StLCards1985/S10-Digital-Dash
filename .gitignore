@@ -1,0 +1,11 @@
+# Local reference photos, original prompt, and separately obtained connector.
+/local/
+
+# Artwork is reproducible with the renderer; the dashboard package is tracked.
+/artwork/
+
+# Python and editor state.
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/

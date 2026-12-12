@@ -1,0 +1,65 @@
+1989 Chevrolet S10 for SimHub - Features and functionality
+==========================================================
+
+Dashboard version: 1.0
+Platform: Assetto Corsa with SimHub and Custom Shaders Patch (CSP)
+
+Display and appearance
+----------------------
+- Photo-calibrated 1989 Chevrolet S10 digital-cluster styling with
+  pre-rendered vacuum-fluorescent display elements and no plastic trim.
+- Pure-black backgrounds and a 1280x720 layout. On the 1920x720 GRID Porsche
+  911 GT3 Cup display, center it without stretching for 320 black pixels
+  on each side.
+- Day and low-glare night palettes, selectable via SimHub's global
+  day/night control or a mapped Dash action A.
+- Pre-rendered digits, legends and icons; no font installation is needed
+  to use the dashboard.
+
+Dashboard pages
+---------------
+1. Cluster + Race Data: the complete cluster, flags, current/last/best
+   lap times, and four-corner tire and brake temperatures.
+2. Instrument Cluster: the cluster and flags without the race-data panel.
+3. Cluster + Vehicle Status: the same cluster and tire/brake temperatures,
+   with ABS, traction control, headlights and wipers in place of lap times.
+
+Instrument and telemetry functions
+----------------------------------
+- Digital speed with MPH or km/h legend; adaptive 24-bar tachometer;
+  gear lens and selected-gear pointer; and a fuel-level gauge.
+- Battery voltage is simulated from RPM. Coolant temperature and oil
+  pressure use available telemetry or simulated values when not reported.
+- Odometer displays the CSP total-distance value received through
+  UDPConnectorDataPlugin.DistanceDrivenTotalKm, converted to miles and
+  rounded to one tenth. It has seven integer digits, a decimal point and
+  one fractional digit, with leading zeros (example: 0000242.4). The
+  example is not a preset value. Missing/invalid data displays -------.-.
+- Odometer uses no separate S10Odometer plugin or session-distance fallback.
+  CSP supplies the total; the dashboard does not save mileage. Connector
+  Single-precision values can make tenths skip or be inaccurate at high
+  mileage. Persistence and car changes should be checked in the live game.
+- Left, right and hazard indicators animate three nested arrow outlines:
+  small, medium, large, then off. Hazards use synchronized arrows.
+- The status page displays reported ABS and TC levels, headlight/flash
+  on/off, and wiper on/off plus the reported mode. Unavailable status
+  displays dashes rather than an invented value.
+
+Setup and limitations
+---------------------
+- Import dashboard\S10 Digital Dash.simhubdash and select "1989 Chevrolet S10".
+- The odometer and AC Extended Controls data use the separately obtained
+  DaZD.UDPConnector.dll and the complete SimHubUDPConnector Lua app with
+  LegacyDataExtension enabled. The main Lua file alone is not the
+  complete app. Some functions require compatible car/CSP support.
+- UDP values can be stale if the sender stops while the game is running;
+  the receiver does not expose a packet age or matching car ID. Keep its
+  reset-on-game-stop setting enabled and verify changing properties.
+- The old companion's saved mileage is not automatically merged into CSP.
+  Preserve any existing mileage.json backup; do not add totals together
+  without accounting for overlapping driving history.
+- Connector and dashboard tests use fixtures. A live game, physical display
+  and cross-session persistence have not been verified by those tests.
+
+See README.TXT for full setup, mappings, telemetry, caveats, previews and
+rebuild instructions. See CHANGELOG.TXT for the revision history.
