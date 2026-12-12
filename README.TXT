@@ -55,7 +55,6 @@ FOLDER LAYOUT
   src\            Artwork renderer, package builder and preview generator.
   tests\          Dashboard and optional native connector tests.
   docs\           Version 1.0 features and reconstructed changelog.
-  assets\         Original project logo.
   artwork\        Generated sprites; ignored by Git.
   local\          Reference photos, original prompt and separately obtained
                   connector files; local-only and ignored by Git.

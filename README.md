@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/s10-logo.svg" alt="S10 Digital Dash project logo" width="520">
+  <a href="https://www.simhubdash.com/">
+    <img src="https://www.simhubdash.com/wp-content/uploads/2017/09/gamehub-icon-small-text-1.png" alt="SimHub" width="280">
+  </a>
 </p>
 
 # 1989 Chevrolet S10 Digital Dash
@@ -10,7 +12,7 @@ a low-glare night mode. Designed for a 1280×720 area on the GRID Porsche displa
 
 ![S10 dashboard sample, with speedometer, gauges and race data](preview/S10%20Digital%20Dash%20preview%20-%20cruise%2055%20mph.png)
 
-The logo above is original project artwork, not an official SimHub logo.
+This is an independent dashboard for SimHub and is not endorsed by SimHub.
 See [features](./docs/FEATURES.TXT) and [changelog](./docs/CHANGELOG.TXT).
 
 A SimHub dashboard for Assetto Corsa that recreates the vacuum-fluorescent (VFD) digital cluster of the 1989 Chevrolet S10. All display backgrounds are pure black: there is no tinted glass, colored panel border or plastic trim. Unlit segments are faint neutral grey, with glow confined to the illuminated elements.
@@ -45,7 +47,6 @@ and the [supplied video](https://www.youtube.com/watch?v=4qigntyJW_Y) for the ou
 - [src/](./src/): artwork renderer, package builder and preview generator.
 - [tests/](./tests/): dashboard regression and optional native connector checks.
 - [docs/](./docs/): version 1.0 features and reconstructed revision history.
-- [assets/](./assets/): original project logo.
 - `artwork/`: generated sprites, ignored by Git and regenerated when rebuilding.
 - `local/`: ignored local-only reference photos, original prompt and separately
   obtained third-party connector files. They are not included in the repository.
@@ -309,8 +310,9 @@ For rendering, `render_artwork.py` reads Arial from `C:\Windows\Fonts` and Euras
 ## Licensing and attribution
 
 This project's original files are provided under the [MIT License](./LICENSE).
-SimHub, Assetto Corsa, Chevrolet and their respective marks belong to their owners. The project
-logo is original artwork and does not imply endorsement. The separately obtained
+SimHub, Assetto Corsa, Chevrolet and their respective marks belong to their owners.
+The logo is hosted by SimHub, identifies the supported platform, and is not
+covered by this project's MIT license. The separately obtained
 UDP connector and fonts are subject to their own terms; they are not included
 as standalone files. Reference photos and the original prompt stay local and
 are excluded by `.gitignore`.
